@@ -1,1 +1,11 @@
-Welcome to the drivers_of_innovation wiki!
+17 June: 
+
+- We discussed the two data sets [Maybe we can describe them here].  Probably the patent/papers one is the most useful. 
+- We discussed about the models. The "power law" functional form of the innovation rate can be generalized. 
+
+
+
+30 June 
+
+- Introduce the wiki 
+- Check how to start 
