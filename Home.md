@@ -9,3 +9,13 @@
 
 - Introduce the wiki 
 - Check how to start 
+
+Outline of the paper
+
+- Problem description
+- Methods
+- Implementation and Results
+- Conclusions 
+
+To do 
+- Define the data, and check what is needed
